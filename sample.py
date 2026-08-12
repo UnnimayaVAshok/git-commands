@@ -14,12 +14,16 @@ git commit -m "message" - save the change permanently in it with a message
 
 git log - helps to get the history(all commits)
 
-git restore sample.py - 
+git restore sample.py - restore the last commited change into modified file
 
-git diff sample.py - 
+git diff - get the difference between last commited and modified file
 
-git branch - 
+git branch - list all the branches in the git
 
-git switch - 
+git branch development - create new branch development
+
+git switch development - changes branche from master to development
+
+
 
 """
