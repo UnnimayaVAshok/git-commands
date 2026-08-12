@@ -14,4 +14,12 @@ git commit -m "message" - save the change permanently in it with a message
 
 git log - helps to get the history(all commits)
 
+git restore sample.py - 
+
+git diff sample.py - 
+
+git branch - 
+
+git switch - 
+
 """
